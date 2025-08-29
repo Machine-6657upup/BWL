@@ -76,5 +76,55 @@
       "bottom_model_party_b": "ResNet18_Bottom",
       "top_model": "FCNN_Top_4"
     }
+  },
+  "mnist": {
+    "model_type": "resnet",
+    "params": {
+      "num_classes": 10,
+      "embedding_dim": 128
+    },
+    "feature_partition": {
+      "method": "random",
+      "private_ratio": 0.3,
+      "random_state": 42,
+      "shap_model_type": "xgboost"
+    },
+    "bwl": {
+      "bottom_model_party_a": "ResNet18_Bottom",
+      "bottom_model_public": "ResNet18_Shadow",
+      "bottom_model_private": "ResNet18_Private",
+      "shadow_top_model": "FCNN_Top_4",
+      "main_top_model": "FCNN_Main_Top_4"
+    },
+    "vanilla": {
+      "bottom_model_party_a": "ResNet18_Bottom",
+      "bottom_model_party_b": "ResNet18_Bottom",
+      "top_model": "FCNN_Top_4"
+    }
+  },
+  "fmnist": {
+    "model_type": "resnet",
+    "params": {
+      "num_classes": 10,
+      "embedding_dim": 128
+    },
+    "feature_partition": {
+      "method": "random",
+      "private_ratio": 0.3,
+      "random_state": 42,
+      "shap_model_type": "xgboost"
+    },
+    "bwl": {
+      "bottom_model_party_a": "ResNet18_Bottom",
+      "bottom_model_public": "ResNet18_Shadow",
+      "bottom_model_private": "ResNet18_Private",
+      "shadow_top_model": "FCNN_Top_4",
+      "main_top_model": "FCNN_Main_Top_4"
+    },
+    "vanilla": {
+      "bottom_model_party_a": "ResNet18_Bottom",
+      "bottom_model_party_b": "ResNet18_Bottom",
+      "top_model": "FCNN_Top_4"
+    }
   }
 }

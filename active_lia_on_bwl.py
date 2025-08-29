@@ -48,7 +48,9 @@ MODEL_MAP = {
 DATA_LOADER_MAP = {
     "bcw": load_bcw,
     "cifar10": load_cifar10,
-    "cinic10": load_cinic10
+    "cinic10": load_cinic10,
+    "mnist": load_mnist,
+    "fmnist": load_fmnist
 }
 
 # ============================== Malicious Optimizer (from active_lia.py) ==============================
@@ -314,7 +316,7 @@ def save_results(args, main_accuracy, shadow_accuracy, attack_accuracy):
 # ============================== Main Execution ==============================
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Active Label Inference Attack on BWL-defended VFL.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10'], help='Dataset for the attack.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.')    parser.add_argument('--epochs', type=int, default=10, help='Number of VFL training epochs.')
     parser.add_argument('--epochs', type=int, default=10, help='Number of VFL training epochs.')
     parser.add_argument('--attack_epochs', type=int, default=10, help='Number of attack model training epochs.')
     parser.add_argument('--lr', type=float, default=0.001, help='Learning rate.')
@@ -326,7 +328,7 @@ if __name__ == '__main__':
 
     log_dir = 'result'
     os.makedirs(log_dir, exist_ok=True)
-    log_file_path = os.path.join(log_dir, f'active_lia_on_bwl_{args.dataset}_results.txt')
+    log_file_path = os.path.join(log_dir, f'active_lia_on_bwl_{args.dataset}_alpha{args.alpha}_results.txt')
     sys.stdout = Logger(log_file_path, sys.stdout)
 
     print(f"========== 开始在 {args.dataset} 上进行 Active LIA on BWL ==========")

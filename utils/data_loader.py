@@ -32,6 +32,72 @@ def load_bcw():
     print("BCW数据集加载和预处理完成.")
     return (X_a_train_t, X_b_train_t, y_train_t), (X_a_test_t, X_b_test_t, y_test_t)
 
+# --- MNIST Loaders ---
+def load_mnist(data_dir="/root/dataset/mnist"):
+    print("加载MNIST数据集...")
+    # 读取训练数据
+    train_images_path = os.path.join(data_dir, 'train-images-idx3-ubyte')
+    train_labels_path = os.path.join(data_dir, 'train-labels-idx1-ubyte')
+    
+    with open(train_images_path, 'rb') as f:
+        train_images = np.frombuffer(f.read(), dtype=np.uint8, offset=16).reshape(-1, 28, 28)
+    with open(train_labels_path, 'rb') as f:
+        train_labels = np.frombuffer(f.read(), dtype=np.uint8, offset=8)
+    
+    # 读取测试数据
+    test_images_path = os.path.join(data_dir, 't10k-images-idx3-ubyte')
+    test_labels_path = os.path.join(data_dir, 't10k-labels-idx1-ubyte')
+    
+    with open(test_images_path, 'rb') as f:
+        test_images = np.frombuffer(f.read(), dtype=np.uint8, offset=16).reshape(-1, 28, 28)
+    with open(test_labels_path, 'rb') as f:
+        test_labels = np.frombuffer(f.read(), dtype=np.uint8, offset=8)
+    
+    # 归一化并添加通道维度
+    X_train = train_images.reshape(-1, 1, 28, 28).astype("float32") / 255.0
+    X_test = test_images.reshape(-1, 1, 28, 28).astype("float32") / 255.0
+    
+    # 划分左右两部分特征 (按照列划分)
+    X_a_train, X_b_train = X_train[:, :, :, :14], X_train[:, :, :, 14:]
+    X_a_test, X_b_test = X_test[:, :, :, :14], X_test[:, :, :, 14:]
+    
+    print("MNIST数据集加载和预处理完成.")
+    return (torch.from_numpy(X_a_train), torch.from_numpy(X_b_train), torch.from_numpy(train_labels).long()), \
+           (torch.from_numpy(X_a_test), torch.from_numpy(X_b_test), torch.from_numpy(test_labels).long())
+
+# --- Fashion-MNIST Loaders ---
+def load_fmnist(data_dir="/root/dataset/fmnist"):
+    print("加载Fashion-MNIST数据集...")
+    # 读取训练数据
+    train_images_path = os.path.join(data_dir, 'train-images-idx3-ubyte')
+    train_labels_path = os.path.join(data_dir, 'train-labels-idx1-ubyte')
+    
+    with open(train_images_path, 'rb') as f:
+        train_images = np.frombuffer(f.read(), dtype=np.uint8, offset=16).reshape(-1, 28, 28)
+    with open(train_labels_path, 'rb') as f:
+        train_labels = np.frombuffer(f.read(), dtype=np.uint8, offset=8)
+    
+    # 读取测试数据
+    test_images_path = os.path.join(data_dir, 't10k-images-idx3-ubyte')
+    test_labels_path = os.path.join(data_dir, 't10k-labels-idx1-ubyte')
+    
+    with open(test_images_path, 'rb') as f:
+        test_images = np.frombuffer(f.read(), dtype=np.uint8, offset=16).reshape(-1, 28, 28)
+    with open(test_labels_path, 'rb') as f:
+        test_labels = np.frombuffer(f.read(), dtype=np.uint8, offset=8)
+    
+    # 归一化并添加通道维度
+    X_train = train_images.reshape(-1, 1, 28, 28).astype("float32") / 255.0
+    X_test = test_images.reshape(-1, 1, 28, 28).astype("float32") / 255.0
+    
+    # 划分左右两部分特征 (按照列划分)
+    X_a_train, X_b_train = X_train[:, :, :, :14], X_train[:, :, :, 14:]
+    X_a_test, X_b_test = X_test[:, :, :, :14], X_test[:, :, :, 14:]
+    
+    print("Fashion-MNIST数据集加载和预处理完成.")
+    return (torch.from_numpy(X_a_train), torch.from_numpy(X_b_train), torch.from_numpy(train_labels).long()), \
+           (torch.from_numpy(X_a_test), torch.from_numpy(X_b_test), torch.from_numpy(test_labels).long())
+
 # --- Image Loaders (CIFAR-10, CINIC-10) ---
 def unpickle(file):
     with open(file, 'rb') as fo:

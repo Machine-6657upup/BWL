@@ -36,7 +36,9 @@ MODEL_MAP = {
 DATA_LOADER_MAP = {
     "bcw": load_bcw,
     "cifar10": load_cifar10,
-    "cinic10": load_cinic10
+    "cinic10": load_cinic10,
+    "mnist": load_mnist,
+    "fmnist": load_fmnist
 }
 
 # --- 训练函数 (原版 VFL) ---
@@ -151,7 +153,7 @@ def test(args, models, test_data, config):
 # --- 主程序执行 ---
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Run Vanilla VFL training and testing.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10'], help='Dataset to use for training and testing.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset to use for training and testing.')
     parser.add_argument('--epochs', type=int, default=10, help='Number of training epochs.')
     parser.add_argument('--lr', type=float, default=0.001, help='Learning rate.')
     parser.add_argument('--batch_size', type=int, default=64, help='Batch size.')

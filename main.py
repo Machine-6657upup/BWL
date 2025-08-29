@@ -47,7 +47,9 @@ MODEL_MAP = {
 DATA_LOADER_MAP = {
     "bcw": load_bcw,
     "cifar10": load_cifar10,
-    "cinic10": load_cinic10
+    "cinic10": load_cinic10,
+    "mnist": load_mnist,
+    "fmnist": load_fmnist
 }
 
 # --- 训练函数 ---
@@ -238,7 +240,7 @@ def test(args, models, test_data, split_indices, config):
 # --- 主程序执行 ---
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="运行BWL算法，训练并立即测试.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10'], help='用于训练和测试的数据集.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='用于训练和测试的数据集.')
     parser.add_argument('--epochs', type=int, default=10, help='训练周期数.')
     parser.add_argument('--lr', type=float, default=0.001, help='学习率.')
     parser.add_argument('--batch_size', type=int, default=64, help='批处理大小.')
@@ -251,7 +253,7 @@ if __name__ == '__main__':
 
     log_dir = 'result'
     os.makedirs(log_dir, exist_ok=True)
-    log_file_path = os.path.join(log_dir, f'bwl_{args.dataset}_results.txt')
+    log_file_path = os.path.join(log_dir, f'bwl_{args.dataset}_alpha{args.alpha}_results.txt')
     sys.stdout = Logger(log_file_path, sys.stdout)
     
     trained_models, test_data, split_indices, config = train(args)

@@ -38,7 +38,9 @@ MODEL_MAP = {
 DATA_LOADER_MAP = {
     "bcw": load_bcw,
     "cifar10": load_cifar10,
-    "cinic10": load_cinic10
+    "cinic10": load_cinic10,
+    "mnist": load_mnist,
+    "fmnist": load_fmnist
 }
 
 # ============================== Phase 1: Standard VFL Training ==============================
@@ -218,7 +220,7 @@ def save_results(args, main_accuracy, attack_accuracy):
 # ============================== Main Execution ==============================
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Passive Label Inference Attack on Vanilla VFL.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10'], help='Dataset for the attack.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.')
     parser.add_argument('--epochs', type=int, default=10, help='Number of VFL training epochs.')
     parser.add_argument('--attack_epochs', type=int, default=10, help='Number of attack model training epochs.')
     parser.add_argument('--lr', type=float, default=0.001, help='Learning rate.')
