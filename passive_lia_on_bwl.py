@@ -13,7 +13,7 @@ from sklearn.model_selection import train_test_split
 
 import models.architectures as arch
 from losses.boundary_wandering_loss import boundary_wandering_loss
-from utils.data_loader import load_bcw, load_cifar10, load_cinic10, create_dataloader
+from utils.data_loader import load_bcw, load_cifar10, load_cinic10, load_fmnist, load_mnist, create_dataloader
 from utils.feature_partition import partition_features
 
 # --- 日志记录类 ---
@@ -280,7 +280,8 @@ def save_results(args, main_accuracy, shadow_accuracy, attack_accuracy):
 # ============================== Main Execution ==============================
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Passive Label Inference Attack on BWL-defended VFL.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.')    parser.add_argument('--epochs', type=int, default=10, help='Number of VFL training epochs.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.')
+    parser.add_argument('--epochs', type=int, default=10, help='Training epochs.')
     parser.add_argument('--attack_epochs', type=int, default=10, help='Number of attack model training epochs.')
     parser.add_argument('--lr', type=float, default=0.001, help='Learning rate.')
     parser.add_argument('--batch_size', type=int, default=64, help='Batch size.')

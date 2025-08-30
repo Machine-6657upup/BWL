@@ -1,0 +1,6 @@
+========== 开始在 fmnist 上进行 Passive LIA on BWL ==========
+加载Fashion-MNIST数据集...
+Fashion-MNIST数据集加载和预处理完成.
+数据切分完成: VFL训练数据 54000 条, 攻击者辅助数据 6000 条。
+--- Phase 1: 在VFL数据上进行BWL训练 ---
+--- 开始在 fmnist 数据集上进行BWL训练 (共 10 个周期) ---

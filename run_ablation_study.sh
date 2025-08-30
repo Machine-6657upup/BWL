@@ -4,7 +4,7 @@
 # 运行不同版本的BWL来验证各组件的贡献
 
 # 设置使用的GPU
-export CUDA_VISIBLE_DEVICES=4
+export CUDA_VISIBLE_DEVICES=0
 
 echo "=================================================="
 echo "开始BWL消融实验"

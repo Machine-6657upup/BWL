@@ -1,0 +1,180 @@
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/miniconda3/envs/torch/lib/python3.12/site-packages/xgboost/core.py:377: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc >= 2.28) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.18' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '97.37' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '10.53' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '5.26' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '95.61' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '17.54' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '96.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '95.61' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '37.72' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '94.74' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '95.61' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.68' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.87' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '47.50' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.44' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '45.41' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.49' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '44.89' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.21' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '54.30' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.90' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '44.61' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.68' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'N/A' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/direct_lia_on_bwl.py:159: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '42.82' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '74.02' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.55' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.11' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.22' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.80' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '72.65' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.36' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '68.65' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.41' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.77' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.50' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.48' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.38' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '69.28' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.29' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.09' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '68.86' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/passive_lia_on_bwl.py:273: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.02' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '74.14' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.91' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.45' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.28' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.24' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.47' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.02' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.34' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.39' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '73.17' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.28' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '71.86' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.17' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '68.42' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '70.16' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '72.59' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '69.96' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())
+/home/huangtu/BWL/active_lia_on_bwl.py:309: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '68.86' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[existing_index, list(new_record.keys())] = list(new_record.values())

@@ -33,7 +33,7 @@ def load_bcw():
     return (X_a_train_t, X_b_train_t, y_train_t), (X_a_test_t, X_b_test_t, y_test_t)
 
 # --- MNIST Loaders ---
-def load_mnist(data_dir="/root/dataset/mnist"):
+def load_mnist(data_dir="/home/huangtu/BWL/dataset/mnist"):
     print("加载MNIST数据集...")
     # 读取训练数据
     train_images_path = os.path.join(data_dir, 'train-images-idx3-ubyte')
@@ -66,7 +66,7 @@ def load_mnist(data_dir="/root/dataset/mnist"):
            (torch.from_numpy(X_a_test), torch.from_numpy(X_b_test), torch.from_numpy(test_labels).long())
 
 # --- Fashion-MNIST Loaders ---
-def load_fmnist(data_dir="/root/dataset/fmnist"):
+def load_fmnist(data_dir="/home/huangtu/BWL/dataset/fmnist"):
     print("加载Fashion-MNIST数据集...")
     # 读取训练数据
     train_images_path = os.path.join(data_dir, 'train-images-idx3-ubyte')
@@ -104,7 +104,7 @@ def unpickle(file):
         dict = pickle.load(fo, encoding='bytes')
     return dict
 
-def load_cifar10(data_dir="/root/dataset/cifar10"):
+def load_cifar10(data_dir="/home/huangtu/BWL/dataset/cifar10"):
     print("加载CIFAR-10数据集...")
     train_data, train_labels = [], []
     for i in range(1, 6):
@@ -128,7 +128,7 @@ def load_cifar10(data_dir="/root/dataset/cifar10"):
     return (torch.from_numpy(X_a_train), torch.from_numpy(X_b_train), torch.from_numpy(y_train).long()), \
            (torch.from_numpy(X_a_test), torch.from_numpy(X_b_test), torch.from_numpy(y_test).long())
 
-def load_cinic10(data_dir="/root/dataset/cinic10/data"):
+def load_cinic10(data_dir="/home/huangtu/BWL/dataset/cinic10/data"):
     print("加载CINIC-10数据集...")
     train_df = pd.read_parquet(os.path.join(data_dir, 'train-00000-of-00001.parquet'))
     test_df = pd.read_parquet(os.path.join(data_dir, 'test-00000-of-00001.parquet'))

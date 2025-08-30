@@ -74,7 +74,7 @@ def test_ablation_versions():
         print(f"{i}. 测试 {test_case['name']}")
         print("-" * 50)
         
-        cmd = f"cd /root/project/sys/BWL && python3 {test_case['script']} {test_case['args']}"
+        cmd = f"cd /home/huangtu/BWL && python3 {test_case['script']} {test_case['args']}"
         
         start_time = time.time()
         success, stdout, stderr = run_command_with_timeout(cmd, timeout)
@@ -158,7 +158,7 @@ def check_files():
     missing_files = []
     
     for file_path in required_files:
-        full_path = f'/root/project/sys/BWL/{file_path}'
+        full_path = f'//home/huangtu/BWL/{file_path}'
         if os.path.exists(full_path):
             print(f"✅ {file_path}: 存在")
         else:

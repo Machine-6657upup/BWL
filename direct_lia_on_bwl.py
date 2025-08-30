@@ -12,7 +12,7 @@ import pandas as pd
 from torch.utils.data import TensorDataset, DataLoader
 
 import models.architectures as arch
-from utils.data_loader import load_bcw, load_cifar10, load_cinic10, create_dataloader
+from utils.data_loader import load_bcw, load_cifar10, load_cinic10, load_fmnist, load_mnist, create_dataloader
 from losses.boundary_wandering_loss import boundary_wandering_loss
 
 # --- 日志记录类 ---
@@ -167,7 +167,7 @@ def save_results(args, main_accuracy, attack_accuracy):
 # ============================== Main Execution ==============================
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description="Direct LIA with BWL-style Defense.")
-    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.')    parser.add_argument('--epochs', type=int, default=10, help='Number of VFL training epochs.')
+    parser.add_argument('--dataset', type=str, required=True, choices=['bcw', 'cifar10', 'cinic10', 'mnist', 'fmnist'], help='Dataset for the attack.') 
     parser.add_argument('--epochs', type=int, default=10, help='Number of training epochs.')
     parser.add_argument('--lr', type=float, default=0.001, help='Learning rate.')
     parser.add_argument('--batch_size', type=int, default=64, help='Batch size.')
